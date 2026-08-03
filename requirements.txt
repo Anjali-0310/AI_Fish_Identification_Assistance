@@ -1,0 +1,22 @@
+tensorflow>=2.16
+numpy>=1.26
+pillow>=10.3
+scikit-learn>=1.4
+matplotlib>=3.8
+
+# LLM + LangChain
+langchain>=0.2.6
+langchain-google-genai>=1.0.10
+python-dotenv>=1.0.1
+
+# Speech
+SpeechRecognition>=3.10.4
+gTTS>=2.5.1
+pydub>=0.25.1
+sounddevice>=0.4.6
+scipy>=1.13
+fpdf2>=2.7.9
+
+# App
+streamlit>=1.36.0
+streamlit-mic-recorder>=0.0.8
